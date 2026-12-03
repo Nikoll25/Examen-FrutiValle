@@ -1,0 +1,43 @@
+/* ---------- 4. NAVBAR (4 botones) ---------- */
+.navbar {
+  background-color: var(--verde-900);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 16px;
+}
+
+.navbar__btn {
+  background-color: transparent;
+  color: var(--verde-100);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* ESTADO hover */
+.navbar__btn:hover {
+  background-color: var(--verde-700);
+  color: var(--blanco);
+}
+
+/* ESTADO active (mientras se presiona) */
+.navbar__btn:active {
+  transform: scale(0.96);
+}
+
+/* ESTADO activo (ruta actual) — clase puesta desde React */
+.navbar__btn--activo {
+  background-color: var(--ambar-400);
+  color: var(--gris-900);
+  font-weight: 700;
+}
+
+.navbar__btn--activo:hover {
+  background-color: var(--ambar-400);
+  color: var(--gris-900);
+}
