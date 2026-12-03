@@ -3,6 +3,7 @@
 //creo 4 botones que cambian de ruta usando el hook useNavigate.
 //uso useNavigate que me permite navegar desde CÓDIGO con oneclick
 import { useNavigate, useLocation } from 'react-router-dom';
+import "./Navbar.css"
 
 //creo un Arreglo de configuración: así no repetimos 4 veces el mismo botón.
 const BOTONES = [
