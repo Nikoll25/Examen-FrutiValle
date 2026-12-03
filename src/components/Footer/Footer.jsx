@@ -1,7 +1,9 @@
+import "./Footer.css"
 const Footer = () => {
     return (
         <footer className="footer">
-            <p>© 2026 FrutiValle - Derechos reservados</p>
+            <p>Nikoll Tatiana Guaca Hoyos</p>
+            <p>Ficha:3223899</p>
         </footer>
     );
 };

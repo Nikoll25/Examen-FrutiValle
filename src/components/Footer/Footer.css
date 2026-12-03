@@ -1,5 +1,5 @@
 .footer {
-    background-color: hsl(224, 64%, 33%);
+    background-color:var(--naranja-500);
     color: white;
     text-align: center;
     padding: 20px;
